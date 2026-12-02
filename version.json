@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "4.14",
+  "versionCode": 23,
+  "versionName": "4.15",
   "downloadUrl": "https://github.com/developerrafiahmed/SMT-Reel-Checker/releases/latest",
-  "notes": "Full-screen green checkmark popup on RIGHT reel match"
+  "notes": "Real .xlsx Excel Export (2nd.xlsx design + Summary & Freeze/Filter) + Export & Share Excel buttons"
 }
