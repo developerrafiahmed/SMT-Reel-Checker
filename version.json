@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "4.13",
+  "versionCode": 22,
+  "versionName": "4.14",
   "downloadUrl": "https://github.com/developerrafiahmed/SMT-Reel-Checker/releases/latest",
-  "notes": "Auto-Update Checker, Sound Fix, Sunlord & CR Reel Support, Styled Excel Report"
+  "notes": "Full-screen green checkmark popup on RIGHT reel match"
 }
