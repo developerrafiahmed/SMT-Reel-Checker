@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "4.17",
+  "versionCode": 26,
+  "versionName": "4.18",
   "downloadUrl": "https://github.com/developerrafiahmed/SMT-Reel-Checker/releases/latest",
-  "notes": "Added Sunlord GZ/PZ/UPZ/SZ Ferrite Bead tolerance-code decoder (e.g. GZ1005U102CTF) + real .xlsx export & Share Excel"
+  "notes": "Fixed Sunlord Inductors (SDCL0603Q47NJT02B03) & Ferrite Beads (GZ1005U102CTF), fast .xlsx export to Download/SMT Reel Checker, and working Share Excel"
 }
