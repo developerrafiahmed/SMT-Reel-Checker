@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "4.15",
+  "versionCode": 25,
+  "versionName": "4.17",
   "downloadUrl": "https://github.com/developerrafiahmed/SMT-Reel-Checker/releases/latest",
-  "notes": "Real .xlsx Excel Export (2nd.xlsx design + Summary & Freeze/Filter) + Export & Share Excel buttons"
+  "notes": "Added Sunlord GZ/PZ/UPZ/SZ Ferrite Bead tolerance-code decoder (e.g. GZ1005U102CTF) + real .xlsx export & Share Excel"
 }
